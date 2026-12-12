@@ -1,0 +1,872 @@
+<!DOCTYPE html>
+<!-- saved from url=(0047)https://adrianozoino.github.io/CareerPortfolio/ -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Adriano Zoino — enterprise mobility, endpoint management, large-scale MDM migration, technical incident leadership, and automation.">
+  <title>Adriano Zoino | Enterprise Mobility &amp; Endpoint Management</title>
+
+<style>
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background: linear-gradient(to bottom right, #cce0ff, #e6f0ff);
+    margin: 0;
+    padding: 20px;
+  }
+
+  h1, h2 {
+    color: #003366;
+    animation: fadeIn 1s ease-in;
+  }
+
+  h2 {
+    scroll-margin-top: 60px; /* Prevent sticky nav from covering section headers */
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-10px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  p {
+    color: #333;
+    max-width: 600px;
+    margin: auto;
+  }
+
+  /* ✅ Scrollable Nav Bar */
+  .scroll-nav {
+    position: sticky;
+    top: 0;
+    background-color: #ffffff;
+    display: flex;
+    overflow-x: auto;
+    white-space: nowrap;
+    padding: 10px 0;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    border-bottom: 1px solid #ccc;
+    z-index: 1000;
+  }
+
+  .scroll-nav a {
+    display: inline-block;
+    padding: 10px 14px;
+    margin: 0 6px;
+    font-weight: bold;
+    color: #0077cc;
+    text-decoration: none;
+    flex-shrink: 0;
+    border-radius: 6px;
+    transition: background-color 0.3s ease;
+  }
+
+  .scroll-nav a:hover {
+    background-color: #f0f0f0;
+  }
+
+  @media (max-width: 600px) {
+    .scroll-nav {
+      padding: 8px 0;
+    }
+
+    .scroll-nav a {
+      padding: 10px 12px;
+      font-size: 0.95em;
+    }
+  }
+
+  .profile-container {
+    position: relative;
+    display: inline-block;
+    margin-top: 20px;
+  }
+
+  .profile {
+    width: 200px;
+    border-radius: 50%;
+    border: 3px solid #0077cc;
+    transition: transform 0.3s ease;
+  }
+
+  .profile:hover {
+    transform: scale(1.05);
+    cursor: pointer;
+  }
+
+  .linkedin-overlay {
+    position: absolute;
+    bottom: -15px;
+    right: -15px;
+    width: 70px;
+  }
+
+  .linkedin-overlay img {
+    width: 100%;
+    border-radius: 50%;
+    border: 2px solid #0077cc;
+    animation: pulse 2s infinite;
+  }
+
+  @keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+    100% { transform: scale(1); }
+  }
+
+  .education-section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    margin: 20px auto;
+  }
+
+  .education-section img {
+    width: 80px;
+    height: auto;
+  }
+
+  .education-text {
+    text-align: left;
+  }
+
+  .company-section {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin: 20px auto;
+  }
+
+  .company-section img {
+    width: 100px;
+    height: auto;
+  }
+
+  .certification-block {
+    background-color: #f9f9f9;
+    border-left: 4px solid #0078D4;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 6px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: left;
+  }
+
+  .certification-block h3 {
+    margin-top: 0;
+    color: #003366;
+  }
+
+  .certification-block img {
+    width: 120px;
+    height: auto;
+    margin-top: 10px;
+    margin-left: 0;
+    display: inline-block;
+    vertical-align: middle;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  .certification-block img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  }
+
+  .certification-block img[src="ups.png"] {
+    height: auto;
+    width: auto;
+    max-height: 60px;
+    max-width: 100px;
+    object-fit: contain;
+  }
+
+  details summary {
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 10px;
+    transition: color 0.3s ease;
+    color: #0077cc;
+  }
+
+  details[open] summary {
+    color: #0078D4;
+  }
+
+  details p, details ul {
+    animation: fadeIn 0.4s ease-in-out;
+    margin-top: 10px;
+    color: #333;
+  }
+
+  table {
+    margin: 30px auto;
+    border-collapse: collapse;
+    width: 90%;
+    max-width: 800px;
+    background-color: #ffffff;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    overflow-x: auto;
+    display: block;
+  }
+
+  th, td {
+    border: 1px solid #ccc;
+    padding: 12px;
+    text-align: left;
+  }
+
+  th {
+    background-color: #cce0ff;
+    color: #003366;
+  }
+
+  .badge-gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    margin: 30px auto;
+    padding: 20px 0;
+  }
+
+  .badge-gallery div {
+    width: 120px;
+  }
+
+  .badge-gallery img {
+    width: 100%;
+    border-radius: 8px;
+    border: 2px solid #ccc;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  .badge-gallery img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 10px rgba(0, 119, 204, 0.5);
+  }
+
+  .badge-gallery p {
+    font-size: 0.9em;
+    margin-top: 8px;
+  }
+
+  .badge-item {
+    text-align: center;
+    flex: 0 0 auto;
+  }
+
+  .badge-item img {
+    width: 120px;
+    height: auto;
+    border-radius: 6px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  }
+
+  .badge-item p {
+    font-size: 0.85em;
+    margin-top: 6px;
+  }
+
+  @media (max-width: 600px) {
+    .badge-item img {
+      width: 100px;
+    }
+  }
+
+  footer {
+    margin-top: 40px;
+    font-size: 0.9em;
+    color: #666;
+  }
+
+  .skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+    margin: 30px auto;
+    max-width: 900px;
+    padding: 10px;
+  }
+
+  .skills-grid div {
+    background-color: #f0f8ff;
+    border: 1px solid #cce0ff;
+    border-radius: 8px;
+    padding: 12px;
+    font-weight: bold;
+    color: #003366;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  .skills-grid div:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    background-color: #e6f0ff;
+  }
+
+  .fade-box {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    max-width: 800px;
+    margin: 30px auto;
+    font-size: 1.1em;
+    line-height: 1.6;
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeInUp 1.2s ease-out forwards;
+  }
+
+  @keyframes fadeInUp {
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+.contribution-card {
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  padding: 16px 20px;
+  font-size: 1em;
+  line-height: 1.6;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  animation: fadeInUp 1.2s ease-out forwards;
+  opacity: 0;
+  transform: translateY(20px);
+}
+
+.contribution-card summary {
+  font-weight: bold;
+  font-size: 1.1em;
+  color: #003366;
+  cursor: pointer;
+  margin-bottom: 10px;
+}
+
+.contribution-card[open] {
+  transform: translateY(0);
+  opacity: 1;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.12);
+}
+
+.contribution-card ul {
+  margin-top: 10px;
+  padding-left: 20px;
+  color: #333;
+}
+
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.contribution-card ul {
+  margin-top: 10px;
+  padding-left: 1.2em; /* Aligns bullets with paragraph text */
+  list-style-position: inside; /* Keeps bullets aligned with text block */
+  color: #333;
+}
+.contribution-card {
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  padding: 16px 20px;
+  font-size: 1em;
+  line-height: 1.6;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  animation: fadeInUp 1.2s ease-out forwards;
+  opacity: 0;
+  transform: translateY(20px);
+}
+
+.contribution-card[open] {
+  transform: translateY(0);
+  opacity: 1;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.12);
+}
+
+.contribution-card summary {
+  font-weight: bold;
+  font-size: 1.2em;
+  color: #003366;
+  cursor: pointer;
+  margin-bottom: 10px;
+  padding: 12px 16px;
+  background-color: #f0f8ff;
+  border-radius: 6px;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  display: flex;
+  align-items: center;
+}
+
+.contribution-card summary::before {
+  content: attr(data-icon);
+  font-size: 1.6em;
+  margin-right: 12px;
+}
+
+.contribution-card summary:hover {
+  background-color: #e6f2ff;
+  transform: scale(1.02);
+}
+
+.card-summary {
+  font-size: 1.05em;
+  color: #333;
+  margin-bottom: 10px;
+  line-height: 1.6;
+}
+
+.contribution-card ul {
+  margin-top: 10px;
+  padding-left: 1.2em;
+  list-style-position: inside;
+  color: #333;
+}
+
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+</style>
+
+</head>
+<body data-new-gr-c-s-check-loaded="14.1116.0" data-gr-ext-installed="">
+<a id="top"></a>
+<nav class="scroll-nav">
+  <a href="#top"><span style="font-size:1.2em;">🏠</span> Home</a>
+  <a href="#education"><span style="font-size:1.2em;">🎓</span> Education</a>
+  <a href="#experience"><span style="font-size:1.2em;">💼</span> Experience</a>
+  <a href="#certifications"><span style="font-size:1.2em;">✅</span> Certifications</a>
+  <a href="#contributions"><span style="font-size:1.2em;">🛠️</span> Contributions</a>
+  <a href="#plan"><span style="font-size:1.2em;">📅</span> Plan</a>
+  <a href="#skills"><span style="font-size:1.2em;">🧠</span> Skills</a>
+  <a href="#contact"><span style="font-size:1.2em;">📬</span> Contact</a>
+</nav>
+
+<h1 style="margin-top:30px; font-size:2.4em; color:#003366; border-bottom:3px solid #0077cc; padding-bottom:10px;">
+  Adriano Zoino's Career Portfolio
+</h1>
+
+  <div class="profile-container">
+  <a href="http://www.linkedin.com/in/adriano-zoino-it" target="_blank">
+    <img src="index_files/profile_gCKi.jpg" alt="Adriano Zoino" class="profile">
+    <div class="linkedin-overlay">
+      <img src="index_files/linkedin_gCKi.jpg" alt="LinkedIn Logo" title="Connect on LinkedIn">
+    </div>
+  </a>
+  <a href="Adriano_Zoino_Resume.pdf" target="_blank">
+    <div class="resume-overlay" style="position: absolute; bottom: -15px; left: -15px; width: 70px;">
+      <img src="index_files/resume-icon_gCKi.png" alt="Resume Icon" title="View My Resume" style="width: 100%; border-radius: 50%; border: 2px solid #0077cc; animation: pulse 2s infinite;">
+    </div>
+  </a>
+</div>
+
+  <h1>Hi! I'm Adriano Zoino</h1>
+  <p style="font-size:1.2em; color:#0077cc; font-weight:bold; margin-top:-10px;">Enterprise Mobility &amp; Endpoint Management | Technical Leadership | MDM Architecture &amp; Cloud Migration</p>
+  <div class="fade-box">
+  Technical escalation point and senior subject matter expert for enterprise fleets of 150,000+ Android and iOS endpoints across airline, healthcare, and field operations. Lead high-severity incident response and cross-vendor coordination with Apple, Zscaler, and Omnissa, while overseeing validation testing and compliance reporting that identify issues before production deployment. Architected and led a global, live-production migration to cloud-hosted Workspace ONE UEM, developing custom Kotlin and C#/Xamarin tooling to automate device migration and reduce downtime and failure points at scale. Serve as the de facto technical lead for a two-person analyst team, providing hands-on mentorship and technical direction for deployment strategy, troubleshooting, and migration execution.
+</div>
+
+<section id="featured-project" style="scroll-margin-top:80px; margin-top:40px;">
+  <h2 style="font-size:1.8em; color:#003366; border-bottom:3px solid #0077cc; padding-bottom:10px;">
+    🎥 Featured Project: Migration Completer
+  </h2>
+  <p style="margin-top:12px; font-size:1.05em; color:#333;">
+    Designed and built an automated migration framework to move Zebra Android handhelds from a legacy on-premises Workspace ONE environment to cloud-hosted Workspace ONE UEM, targeting a fleet of 150,000+ devices in active production use, with no manual configuration required beyond a single trigger tap. Built in C#/Xamarin using Zebra EMDK, with a deterministic Zebra Enterprise Home Screen architecture, automated device-owner transfer, and stall detection with retry logic to keep unattended field migrations resilient to failures. The broader migration effort also incorporated custom Kotlin tooling and staged validation across device models and Android versions.
+  </p>
+  <div style="margin-top:16px;">
+    <div style="position:relative; width:100%; max-width:720px; aspect-ratio:16/9; margin:0 auto; border-radius:8px; overflow:hidden; box-shadow:0 4px 14px rgba(0,0,0,0.15);">
+      <iframe src="index_files/NyA2tiuCgWo_gCKi.html" title="Migration Completer Demo" style="position:absolute; top:0; left:0; width:100%; height:100%; border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="">
+      </iframe>
+    </div>
+    <p style="text-align:center; font-size:0.85em; color:#666; margin-top:8px;">
+      Demo: automated enrollment from legacy ZDM to Workspace ONE Hub on a Zebra TC26/TC27 device.
+      <a href="#contributions" style="color:#0077cc;">See full technical write-up ↓</a>
+    </p>
+  </div>
+</section>
+
+<h2 id="experience" style="margin-top:40px; font-size:1.8em; color:#003366; border-bottom:3px solid #0077cc; padding-bottom:10px;">
+  💼 Experience
+</h2>
+
+
+<div class="certification-block">
+  <h3>Senior Systems Programming Analyst <span style="font-weight: normal;">— NTT DATA (rebadged from UPS)</span></h3>
+  <p style="font-style: italic; color: #555; margin-top: 4px;">
+    Employed by UPS from June 2024 to July 2025; rebadged to NTT DATA effective August 1, 2025, continuing in the same role, team, and responsibilities without interruption.
+  </p>
+  <div style="display:flex; justify-content:center; gap:15px; align-items:center;">
+    <img src="index_files/ntt_gCKi.png" alt="NTT DATA Logo" style="width:130px; margin-top:10px;">
+    <img src="index_files/ups_gCKi.png" alt="UPS Logo" style="width:60px; margin-top:10px;">
+  </div>
+  <details>
+    <summary>Learn More</summary>
+    <p><strong>Dates:</strong> June 2024 – Present</p>
+    <ul>
+      <li>Respond to production outages across airline, healthcare, and ground operations device fleets as primary on-call contact, diagnosing root cause, building and executing the resolution plan, and reporting status through resolution and post-incident review</li>
+      <li>Manage vendor relationships and case escalation with core platform partners including Omnissa, Apple, and Zebra, and coordinate as needed with cellular carriers such as Verizon, AT&amp;T, T-Mobile, and Helix, translating field-reported issues into actionable vendor cases and driving them through to resolution</li>
+      <li>Manage OS and application version compliance across iOS and Android fleets, producing monthly reports for business and information security stakeholders and taking corrective action, from remediation to removal, based on the nature of the compliance issue</li>
+      <li>Support a portfolio of approximately 40 projects and device fleets, executing pre-deployment validation testing on configurations, settings, and feature enhancements using controlled device samples to confirm operational readiness before broader release</li>
+      <li>Architected and led an enterprise-wide migration of 150,000+ devices actively in live production use to Workspace ONE UEM, transitioning from an on-premises platform to the cloud across U.S. operations and international sites throughout Europe, Asia, and South America with minimal disruption to field users</li>
+      <li>Built custom migration tooling in C#/Xamarin using Zebra EMDK, replacing an unreliable native app-launch mechanism with a deterministic architecture on Zebra Enterprise Home Screen, automating device-owner transfer and using stall detection with retry logic to keep unattended field migrations resilient to failures; also developed supporting Kotlin tooling</li>
+      <li>Uphold enterprise deployment policy through a structured, risk-managed rollout process that expands deployment scope in stages, advancing only once each group demonstrates stability</li>
+      <li>Function as de facto technical lead for a 2-person analyst team, mentoring and training on deployment sequencing, troubleshooting, and internal migration tooling, and serving as the team's technical escalation point during project and stakeholder calls</li>
+    </ul>
+  </details>
+</div>
+
+
+<div class="certification-block">
+  <h3>Systems Programming Analyst <span style="font-weight: normal;">— UPS</span></h3>
+  <img src="index_files/ups_gCKi.png" alt="UPS Logo" style="width:60px; margin-top:10px;">
+  <details>
+    <summary>Learn More</summary>
+    <p><strong>Dates:</strong> September 2022 – June 2024</p>
+    <ul>
+      <li>Administered the Workspace ONE UEM environment supporting eight concurrent operational teams (BASETFS, CAIR, CORA, GTSNGS, DOST, GNS WLAN, Premier, CHCS), ensuring endpoint security and availability</li>
+      <li>Served as primary and backup implementation lead across concurrent projects, deploying internal and third-party applications to improve operational performance</li>
+      <li>Partnered with System Engineering and business operations teams to align technical delivery with project timelines and requirements</li>
+    </ul>
+  </details>
+</div>
+
+<div class="certification-block">
+  <h3>Telecommunications Technician <span style="font-weight: normal;">— UPS</span></h3>
+  <img src="index_files/ups_gCKi.png" alt="UPS Logo" style="width:60px; margin-top:10px;">
+  <details>
+    <summary>Learn More</summary>
+    <p><strong>Dates:</strong> July 2021 – August 2022</p>
+    <ul>
+      <li>Managed Machine-to-Machine server infrastructure end-to-end, including provisioning, vulnerability troubleshooting, and decommissioning</li>
+      <li>Audited, reconciled, and processed telecom cellular billing; escalated and resolved cellular and infrastructure issues with carrier vendors</li>
+    </ul>
+  </details>
+</div>
+
+<div class="certification-block">
+  <h3>Help Desk Analyst <span style="font-weight: normal;">— Kean University</span></h3>
+  <img src="index_files/kean_gCKi.png" alt="Kean University Logo" style="width:60px; margin-top:10px;">
+  <details>
+    <summary>Learn More</summary>
+    <p><strong>Dates:</strong> September 2019 – June 2021</p>
+    <ul>
+      <li>Administered servers and user accounts across three campuses (Union NJ, Ocean NJ, Wenzhou China), including account security countermeasures to protect network assets and private data</li>
+      <li>Configured, trained staff on, and deployed IT helpdesk platforms including Freshservice ITSM, Freshcaller, BeyondTrust Remote Support, and Pulse Secure</li>
+    </ul>
+  </details>
+</div>
+
+<h2 id="education" style="margin-top:40px; font-size:1.8em; color:#003366; border-bottom:3px solid #0077cc; padding-bottom:10px;">
+  🎓 Education
+</h2>
+
+
+  <div class="education-section">
+    <img src="index_files/kean_gCKi.png" alt="Kean University Logo">
+    <div class="education-text">
+      <p><strong>Kean University</strong><br>
+      Bachelor of Science in Information Technology</p>
+    </div>
+  </div>
+
+<h2 id="certifications" style="margin-top:40px; font-size:1.8em; color:#003366; border-bottom:3px solid #0077cc; padding-bottom:10px;">
+  ✅ Completed Certifications
+</h2>
+
+<div class="certification-block">
+  <h3>Azure AI Fundamentals <span style="font-weight: normal;">— Microsoft</span></h3>
+  <img src="index_files/ai_gCKi.svg" alt="Azure AI Fundamentals Badge" style="width:100px; margin-top:10px;">
+  <details>
+    <summary>Learn More</summary>
+    <p>Demonstrates foundational knowledge of artificial intelligence concepts and Microsoft Azure AI services. Covers machine learning, computer vision, natural language processing, and responsible AI principles. Validates the ability to identify AI workloads and deploy ethical, scalable solutions in enterprise environments.</p>
+  </details>
+</div>
+
+<div class="certification-block">
+  <h3>Apple Certified IT Professional <span style="font-weight: normal;">— Apple</span></h3>
+  <img src="index_files/apple_gCKi.png" alt="Apple Certified IT Professional Badge" style="width:100px; margin-top:10px;">
+  <details>
+    <summary>Learn More</summary>
+    <p>Advanced proficiency in Apple Business Manager, device enrollment, supervision, and compliance workflows. This certification also covers how to architect an enterprise environment for Apple devices to operate securely and efficiently within a Mobile Device Management (MDM) system. Valid through <strong>08/02/2027</strong>.</p>
+  </details>
+</div>
+
+<div class="certification-block">
+  <h3>Microsoft 365 Fundamentals <span style="font-weight: normal;">— Microsoft</span></h3>
+  <img src="index_files/micro1_gCKi.png" alt="Microsoft 365 Fundamentals Badge" style="width:100px; margin-top:10px;">
+  <details>
+    <summary>Learn More</summary>
+    <p>Demonstrates foundational knowledge of Microsoft 365 services including Teams, Exchange, SharePoint, and OneDrive. Covers cloud concepts, productivity tools, licensing models, and core identity services such as Azure Active Directory for user authentication and access management across enterprise environments.</p>
+  </details>
+</div>
+
+<div class="certification-block">
+  <h3>AWS Certified Cloud Practitioner <span style="font-weight: normal;">— AWS</span></h3>
+  <img src="index_files/aws_gCKi.png" alt="AWS Cloud Practitioner Badge" style="width:100px; margin-top:10px;">
+  <details>
+    <summary>Learn More</summary>
+    <p>Provides a comprehensive understanding of core AWS services, global infrastructure, cloud architecture principles, pricing models, and shared responsibility frameworks. Covers key topics such as compute, storage, networking, identity and access management, and cloud security best practices. While this certification <strong>expired on 01/11/2024</strong>, it remains highly relevant to job functions such as evaluating cloud migration strategies for UPS MDM environments and supporting foundational cloud decision-making across enterprise operations.</p>
+  </details>
+</div>
+
+<div class="certification-block">
+  <h3>CompTIA A+ <span style="font-weight: normal;">— CompTIA</span></h3>
+  <img src="index_files/comptia_gCKi.png" alt="CompTIA A+ Badge" style="width:100px; margin-top:10px;">
+  <details>
+    <summary>Learn More</summary>
+    <p>Certifies foundational IT skills in hardware, networking, troubleshooting, and OS support. <strong>Expired on 07/27/2022</strong> but remains relevant to demonstrated experience and support capabilities.</p>
+  </details>
+</div>
+
+<section id="contributions" style="scroll-margin-top:80px;">
+  <h2 style="font-size:1.8em; color:#003366; border-bottom:3px solid #0077cc; padding-bottom:10px;">
+    🛠️ Technical Contributions &amp; Implementations
+  </h2>
+<p style="text-align:center; font-size:1em; color:#003366; margin-top:10px; padding:12px 24px; background:rgba(255,255,255,0.6); backdrop-filter:blur(6px); border-radius:10px; box-shadow:0 4px 6px rgba(0,0,0,0.1); opacity:0; animation: fadeInUp 1.2s ease-out forwards;">
+  📂 <strong>Click a section</strong> to reveal more about each technical contribution.
+</p>
+
+  <div style="display:grid; gap:20px; max-width:900px; margin:30px auto;">
+
+    <!-- Card 1 -->
+    <details class="contribution-card">
+      <summary data-icon="📱">Mobile Mechanic Maintenix Issue Resolution</summary>
+      <p class="card-summary">
+        <strong>
+          Orchestrated a multi-vendor diagnostic initiative to resolve a critical disruption in UPS Mobile Mechanic workflows. Served as the escalation lead across Apple, Zscaler, and Omnissa, driving resolution through structured analysis and coordinated response.
+        </strong>
+      </p>
+      <ul>
+        <li>Directed end-to-end troubleshooting as primary case manager with Apple, Zscaler, and Omnissa</li>
+        <li>Facilitated OCC bridge calls to align UPS operations with vendor engineering teams</li>
+        <li>Provided on-call support and real-time issue triage for Mobile Mechanic stakeholders</li>
+        <li>Captured and relayed diagnostic telemetry to accelerate vendor-side analysis</li>
+        <li>Proposed contingency workflows to mitigate operational impact during investigation</li>
+        <li>Executed expedited OS deployment strategy and automated hourly status reporting to restore full functionality</li>
+      </ul>
+    </details>
+
+    <!-- Card: Migration Tooling -->
+    <details class="contribution-card">
+      <summary data-icon="🚀">Migration Tooling Development</summary>
+      <p class="card-summary">
+        <strong>
+          Designed and built an automated migration framework to move Zebra Android handhelds from a legacy on-premise Workspace ONE environment to cloud-hosted Workspace ONE UEM, targeting a fleet of 150,000+ devices in active production use, with no manual configuration required beyond a single trigger tap.
+        </strong>
+      </p>
+      <ul>
+        <li>Replaced an unreliable native app-launch mechanism with a deterministic architecture built on Zebra Enterprise Home Screen</li>
+        <li>Automated device-owner transfer from the legacy MDM to the new platform as part of the unattended enrollment sequence</li>
+        <li>Built stall detection with automatic retry logic on downloads and installs to keep unattended field migrations resilient to transient failures</li>
+        <li>Designed a constrained on-device recovery interface limiting field intervention to a small, purpose-built set of fallback actions</li>
+        <li>Built in C#/Xamarin, using Zebra EMDK profiles for carrier configuration and device provisioning</li>
+        <li>Validated the migration sequence across multiple device models and Android OS versions in the field</li>
+      </ul>
+      <div style="margin-top:16px; text-align:center;">
+        <a href="#featured-project" style="color:#0077cc; font-size:0.9em;">🎥 Watch the demo at the top of the page ↑</a>
+      </div>
+    </details>
+
+    <!-- Card 2 -->
+    <details class="contribution-card">
+      <summary data-icon="📲">iOS Notifications System &amp; Update Delivery</summary>
+      <p class="card-summary">
+        <strong>
+          Designed and implemented a unified iOS update delivery framework using Workspace ONE UEM, streamlining deployment and enhancing visibility across UPS enterprise endpoints.
+        </strong>
+      </p>
+      <ul>
+        <li>Engineered a consolidated update process to ensure consistent delivery across device fleets</li>
+        <li>Authored deployment documentation for Systems Engineering and support teams</li>
+        <li>Automated install tracking and visualized adoption metrics through custom reporting</li>
+        <li>Collaborated with VMware, Apple, and Broadcom to validate deployment behavior</li>
+        <li>Documented testing outcomes and platform-specific nuances for future reference</li>
+      </ul>
+    </details>
+
+    <!-- Card 3 -->
+    <details class="contribution-card">
+      <summary data-icon="🔔">Hub Notification Policy</summary>
+      <p class="card-summary">
+        <strong>
+          Developed and enforced a notification policy to drive user compliance and awareness for endpoint updates, leveraging Workspace ONE Hub capabilities.
+        </strong>
+      </p>
+      <ul>
+        <li>Created dynamic pop-up reminders to prompt timely user action on updates</li>
+        <li>Implemented environment-wide policy to standardize Hub notification behavior</li>
+      </ul>
+    </details>
+
+    <!-- Card 4 -->
+    <details class="contribution-card">
+      <summary data-icon="📊">Intelligence Access &amp; Reporting</summary>
+      <p class="card-summary">
+        <strong>
+          Enabled strategic access to Workspace ONE Intelligence and built reusable reporting templates to support compliance, asset tracking, and operational insights.
+        </strong>
+      </p>
+      <ul>
+        <li>Provisioned account-based access for Systems Engineering and project leads</li>
+        <li>Designed modular report templates for recurring use across business units</li>
+        <li>Delivered actionable reports on unauthorized apps, GPS data, Android builds, device lifecycle, and iOS compliance</li>
+      </ul>
+    </details>
+
+    <!-- Card 5 -->
+    <details class="contribution-card">
+      <summary data-icon="🛡️">InfoSec Compliance: Last Seen 30 Days</summary>
+      <p class="card-summary">
+        <strong>
+          Spearheaded a compliance initiative to enforce endpoint visibility standards, aligning with InfoSec requirements and operational continuity goals.
+        </strong>
+      </p>
+      <ul>
+        <li>Led cross-functional communications to ensure enterprise-wide policy adoption</li>
+        <li>Applied 30-day last-seen compliance policy to over 150,000 managed endpoints</li>
+        <li>Delegated reporting responsibilities to designated project representatives</li>
+      </ul>
+    </details>
+
+    <!-- Card 6 -->
+    <details class="contribution-card">
+      <summary data-icon="✈️">UPS Airlines Paperless Initiative</summary>
+      <p class="card-summary">
+        <strong>
+          Supported UPS Airlines’ digital transformation by deploying mobile applications that replaced paper-based workflows for flight crews.
+        </strong>
+      </p>
+      <ul>
+        <li>Delivered Workspace ONE UEM apps enabling secure, paperless cockpit operations</li>
+      </ul>
+    </details>
+
+    <!-- Card 7 -->
+    <details class="contribution-card">
+      <summary data-icon="🧾">Workspace ONE UEM Maintenance Notification System</summary>
+      <p class="card-summary">
+        <strong>
+          Created a scalable notification system to inform stakeholders of console maintenance events, improving transparency and operational readiness.
+        </strong>
+      </p>
+      <ul>
+        <li>Designed editable graphics and authored documentation for scheduled maintenance alerts</li>
+      </ul>
+    </details>
+
+  </div>
+</section>
+
+<h2 id="plan" style="margin-top:40px; font-size:1.8em; color:#003366; border-bottom:3px solid #0077cc; padding-bottom:10px;">
+  📅 Certification Plan
+</h2>
+
+<table>
+  <tbody><tr>
+    <th>Certification</th>
+    <th>Description</th>
+    <th>Badge</th>
+  </tr>
+
+<tr>
+  <td>Azure AI Engineer Associate (AI-102)</td>
+  <td>Design and implement Azure AI solutions including cognitive services, natural language processing, computer vision, and bot frameworks. Emphasizes responsible AI and enterprise-grade deployment strategies.</td>
+  <td style="text-align:center;"><img src="index_files/ai102_gCKi.png" alt="AI-102 Logo" style="height:130px;"></td>
+</tr>
+    <tr>
+    <td>Microsoft Endpoint Administrator Associate (MD-102)</td>
+    <td>Gain expertise in Microsoft Intune, Azure Entra ID, compliance policies, and app deployment across enterprise devices.</td>
+    <td style="text-align:center;"><img src="index_files/md102_gCKi.png" alt="MD-102 Logo" style="height:130px;"></td>
+  </tr>
+  <tr>
+    <td>Omnissa Professional Workspace ONE</td>
+    <td>Master Workspace ONE Intelligence, UEM APIs, and automation workflows for scalable endpoint management.</td>
+    <td style="text-align:center;"><img src="index_files/omnissa_gCKi.png" alt="Omnissa Logo" style="height:150px;"></td>
+  </tr>
+  <tr>
+    <td>Identity and Access Administrator Associate (SC-300)</td>
+    <td>Learn to manage Azure Entra ID, Conditional Access, MFA, and hybrid identity solutions for secure enterprise environments.</td>
+    <td style="text-align:center;"><img src="index_files/sc300_gCKi.png" alt="SC-300 Logo" style="height:130px;"></td>
+  </tr>
+</tbody></table>
+
+
+<h2 id="skills" style="margin-top:40px; font-size:1.8em; color:#003366; border-bottom:3px solid #0077cc; padding-bottom:10px;">
+  🧠 Technical Skills &amp; Platforms
+</h2>
+
+<div class="skills-grid">
+  <div>Omnissa Workspace ONE UEM</div>
+  <div>Workspace ONE Intelligence</div>
+  <div>Mobile Device Management</div>
+  <div>Unified Endpoint Management</div>
+  <div>Device Lifecycle Management</div>
+  <div>MDM Cloud Migration</div>
+  <div>Apple Business Manager</div>
+  <div>Zebra StageNow / EMDK</div>
+  <div>Zero Trust Access Control</div>
+  <div>Kotlin</div>
+  <div>C# / Xamarin</div>
+  <div>Android App Development</div>
+  <div>iOS &amp; Apple Device Management</div>
+  <div>Windows &amp; Linux Endpoint Concepts</div>
+  <div>Microsoft Azure</div>
+  <div>Microsoft Entra ID</div>
+  <div>Incident Management</div>
+  <div>Vendor Management</div>
+  <div>ServiceNow</div>
+  <div>PowerShell</div>
+  <div>MySQL</div>
+  <div>HTML</div>
+  <div>Amazon Web Services</div>
+  <div>Microsoft 365</div>
+</div>
+
+
+<h2 id="contact" style="margin-top:40px; font-size:1.8em; color:#003366; border-bottom:3px solid #0077cc; padding-bottom:10px;">
+  📬 Contact
+</h2>
+
+<div style="background-color:#f9f9f9; border-left:4px solid #0078D4; padding:20px; border-radius:6px; max-width:600px; margin:20px auto; box-shadow:0 2px 6px rgba(0,0,0,0.05); text-align:left; animation: fadeIn 0.8s ease-in;">
+  <p style="margin-bottom:12px;">
+    <span style="font-weight:bold;">✉️ Email:</span> 
+    <a href="mailto:adriano.zoino1@outlook.com" style="color:#0077cc; text-decoration:underline;">
+      adriano.zoino1@outlook.com
+    </a>
+  </p>
+  <p style="margin-bottom:12px;">
+    <span style="font-weight:bold;">📞 Phone:</span> 
+    <a href="tel:+12016604502" style="color:#0077cc; text-decoration:underline;">
+      201-660-4502
+    </a>
+  </p>
+  <p style="margin-bottom:12px;">
+    <span style="font-weight:bold;">📍 Location:</span> Ringwood, NJ
+  </p>
+  <p style="margin-top:20px;">
+    <a href="https://www.linkedin.com/in/adriano-zoino-it" target="_blank" style="display:inline-block; background-color:#0077cc; color:#fff; padding:10px 16px; border-radius:6px; text-decoration:none; font-weight:bold; transition:background-color 0.3s ease;">
+      🔗 Connect on LinkedIn
+    </a>
+  </p>
+</div>
+
+<p>© 2026 Adriano Zoino. All rights reserved.</p>
+
+
+<grammarly-desktop-integration data-grammarly-shadow-root="true"></grammarly-desktop-integration></body></html>
